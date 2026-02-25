@@ -1,6 +1,6 @@
 using Klinova.Domain.Common;
 
-namespace Klinova.Domain.Settings;
+namespace Klinova.Domain.Organization;
 
 /// <summary>Institution details printed on receipts and shown in the application header.</summary>
 public class InstitutionProfile : AuditableEntity

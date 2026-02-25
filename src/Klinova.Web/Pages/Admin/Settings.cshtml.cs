@@ -1,4 +1,4 @@
-using Klinova.Application.Settings;
+using Klinova.Application.Organization;
 using Klinova.Web.Infrastructure;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;

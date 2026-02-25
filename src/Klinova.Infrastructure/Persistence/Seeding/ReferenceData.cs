@@ -1,6 +1,6 @@
 using Klinova.Domain.Organization;
 using Klinova.Domain.Scheduling;
-using Klinova.Domain.Services;
+using Klinova.Domain.Billing;
 
 namespace Klinova.Infrastructure.Persistence.Seeding;
 

@@ -1,6 +1,6 @@
 using Klinova.Domain.Common;
 
-namespace Klinova.Domain.Services;
+namespace Klinova.Domain.Billing;
 
 /// <summary>An entry of the institution's price list (examination, laboratory test, imaging…).</summary>
 public class MedicalService : AuditableEntity

@@ -2,10 +2,10 @@ using System.ComponentModel.DataAnnotations;
 using Klinova.Application.Abstractions;
 using Klinova.Application.Common;
 using Klinova.Domain.Common;
-using Klinova.Domain.Services;
+using Klinova.Domain.Billing;
 using Microsoft.EntityFrameworkCore;
 
-namespace Klinova.Application.Services;
+namespace Klinova.Application.Billing;
 
 public sealed class MedicalServiceInput
 {
