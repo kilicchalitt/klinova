@@ -1,6 +1,6 @@
+using Klinova.Application.Billing;
 using Klinova.Application.Organization;
 using Klinova.Application.Patients;
-using Klinova.Application.Billing;
 using Klinova.Application.Visits;
 using Klinova.Domain.Common;
 using Klinova.Domain.Patients;

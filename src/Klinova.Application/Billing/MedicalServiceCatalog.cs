@@ -1,8 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using Klinova.Application.Abstractions;
 using Klinova.Application.Common;
-using Klinova.Domain.Common;
 using Klinova.Domain.Billing;
+using Klinova.Domain.Common;
 using Microsoft.EntityFrameworkCore;
 
 namespace Klinova.Application.Billing;
