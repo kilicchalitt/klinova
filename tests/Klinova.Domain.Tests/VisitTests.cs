@@ -1,7 +1,6 @@
 using Klinova.Domain.Billing;
 using Klinova.Domain.Common;
 using Klinova.Domain.Organization;
-using Klinova.Domain.Services;
 using Klinova.Domain.Visits;
 
 namespace Klinova.Domain.Tests;

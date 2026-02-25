@@ -1,5 +1,5 @@
-using Klinova.Application.Settings;
-using Klinova.Domain.Settings;
+using Klinova.Application.Organization;
+using Klinova.Domain.Organization;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace Klinova.Web.Pages.Portal;

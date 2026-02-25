@@ -1,6 +1,6 @@
-using Klinova.Application.Settings;
+using Klinova.Application.Organization;
 using Klinova.Application.Visits;
-using Klinova.Domain.Settings;
+using Klinova.Domain.Organization;
 using Klinova.Domain.Visits;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;

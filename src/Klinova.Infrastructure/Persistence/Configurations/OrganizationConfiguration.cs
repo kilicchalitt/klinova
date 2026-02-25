@@ -1,11 +1,25 @@
 using Klinova.Domain.Common;
 using Klinova.Domain.Organization;
-using Klinova.Domain.Services;
-using Klinova.Domain.Settings;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace Klinova.Infrastructure.Persistence.Configurations;
+
+internal sealed class FacilityConfiguration : IEntityTypeConfiguration<Facility>
+{
+    public void Configure(EntityTypeBuilder<Facility> b)
+    {
+        b.Property(f => f.Name).HasMaxLength(FieldLengths.ShortText).IsRequired();
+        b.Property(f => f.City).HasMaxLength(FieldLengths.Name).IsRequired();
+        b.Property(f => f.District).HasMaxLength(FieldLengths.Name).IsRequired();
+        b.Property(f => f.Address).HasMaxLength(FieldLengths.Address);
+        b.Property(f => f.Phone).HasMaxLength(FieldLengths.Phone);
+        b.Property(f => f.CreatedBy).HasMaxLength(FieldLengths.ShortText);
+        b.Property(f => f.UpdatedBy).HasMaxLength(FieldLengths.ShortText);
+        b.HasIndex(f => f.Name).IsUnique();
+        b.HasIndex(f => new { f.City, f.District });
+    }
+}
 
 internal sealed class PolyclinicConfiguration : IEntityTypeConfiguration<Polyclinic>
 {
@@ -46,19 +60,6 @@ internal sealed class DoctorConfiguration : IEntityTypeConfiguration<Doctor>
             .OnDelete(DeleteBehavior.Restrict);
 
         b.HasIndex(d => d.UserId).IsUnique();
-    }
-}
-
-internal sealed class MedicalServiceConfiguration : IEntityTypeConfiguration<MedicalService>
-{
-    public void Configure(EntityTypeBuilder<MedicalService> b)
-    {
-        b.Property(s => s.Code).HasMaxLength(FieldLengths.Code).IsRequired();
-        b.Property(s => s.Name).HasMaxLength(FieldLengths.ShortText).IsRequired();
-        b.Property(s => s.Category).HasMaxLength(FieldLengths.Name);
-        b.Property(s => s.CreatedBy).HasMaxLength(FieldLengths.ShortText);
-        b.Property(s => s.UpdatedBy).HasMaxLength(FieldLengths.ShortText);
-        b.HasIndex(s => s.Code).IsUnique();
     }
 }
 

@@ -57,9 +57,6 @@ public sealed class PatientService(IAppDbContext db)
         => await db.Patients.AsNoTracking().FirstOrDefaultAsync(p => p.Id == id, ct)
            ?? throw NotFoundException.For("Hasta", id);
 
-    public Task<Patient?> FindByNationalIdAsync(string nationalId, CancellationToken ct = default)
-        => db.Patients.AsNoTracking().FirstOrDefaultAsync(p => p.NationalId == nationalId.Trim(), ct);
-
     public async Task<int> RegisterAsync(PatientInput input, CancellationToken ct = default)
     {
         await EnsureNationalIdIsUniqueAsync(input.NationalId, excludeId: null, ct);
