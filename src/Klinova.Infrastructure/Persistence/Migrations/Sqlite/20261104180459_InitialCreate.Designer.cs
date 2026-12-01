@@ -340,7 +340,7 @@ namespace Klinova.Infrastructure.Persistence.Migrations.Sqlite
                     b.ToTable("Patients");
                 });
 
-            modelBuilder.Entity("Klinova.Domain.Services.MedicalService", b =>
+            modelBuilder.Entity("Klinova.Domain.Billing.MedicalService", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -389,7 +389,7 @@ namespace Klinova.Infrastructure.Persistence.Migrations.Sqlite
                     b.ToTable("MedicalServices");
                 });
 
-            modelBuilder.Entity("Klinova.Domain.Settings.InstitutionProfile", b =>
+            modelBuilder.Entity("Klinova.Domain.Organization.InstitutionProfile", b =>
                 {
                     b.Property<int>("Id")
                         .HasColumnType("INTEGER");
@@ -817,7 +817,7 @@ namespace Klinova.Infrastructure.Persistence.Migrations.Sqlite
 
             modelBuilder.Entity("Klinova.Domain.Visits.VisitItem", b =>
                 {
-                    b.HasOne("Klinova.Domain.Services.MedicalService", null)
+                    b.HasOne("Klinova.Domain.Billing.MedicalService", null)
                         .WithMany()
                         .HasForeignKey("MedicalServiceId")
                         .OnDelete(DeleteBehavior.Restrict)

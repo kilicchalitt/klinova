@@ -6,7 +6,6 @@ using Klinova.Domain.Appointments;
 using Klinova.Domain.Organization;
 using Klinova.Domain.Patients;
 using Klinova.Domain.Scheduling;
-using Klinova.Domain.Settings;
 using Klinova.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;

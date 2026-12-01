@@ -6,8 +6,6 @@ using Klinova.Domain.Notifications;
 using Klinova.Domain.Organization;
 using Klinova.Domain.Patients;
 using Klinova.Domain.Scheduling;
-using Klinova.Domain.Services;
-using Klinova.Domain.Settings;
 using Klinova.Domain.Visits;
 using Klinova.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;

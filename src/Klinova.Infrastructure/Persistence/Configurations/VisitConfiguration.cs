@@ -1,4 +1,3 @@
-using Klinova.Domain.Auditing;
 using Klinova.Domain.Billing;
 using Klinova.Domain.Common;
 using Klinova.Domain.Visits;
@@ -40,30 +39,6 @@ internal sealed class VisitItemConfiguration : IEntityTypeConfiguration<VisitIte
     {
         b.Property(i => i.ServiceCode).HasMaxLength(FieldLengths.Code).IsRequired();
         b.Property(i => i.ServiceName).HasMaxLength(FieldLengths.ShortText).IsRequired();
-        b.HasOne<Domain.Services.MedicalService>().WithMany().HasForeignKey(i => i.MedicalServiceId).OnDelete(DeleteBehavior.Restrict);
-    }
-}
-
-internal sealed class PaymentConfiguration : IEntityTypeConfiguration<Payment>
-{
-    public void Configure(EntityTypeBuilder<Payment> b)
-    {
-        b.Property(p => p.Note).HasMaxLength(FieldLengths.ShortText * 2);
-        b.Property(p => p.ReceivedBy).HasMaxLength(FieldLengths.ShortText);
-        b.HasIndex(p => p.VisitId).IsUnique();
-        b.HasIndex(p => p.PaidAtUtc);
-    }
-}
-
-internal sealed class AuditLogConfiguration : IEntityTypeConfiguration<AuditLog>
-{
-    public void Configure(EntityTypeBuilder<AuditLog> b)
-    {
-        b.Property(l => l.UserId).HasMaxLength(450);
-        b.Property(l => l.UserName).HasMaxLength(FieldLengths.ShortText);
-        b.Property(l => l.EntityName).HasMaxLength(FieldLengths.ShortText).IsRequired();
-        b.Property(l => l.EntityId).HasMaxLength(FieldLengths.ShortText);
-        b.HasIndex(l => l.TimestampUtc);
-        b.HasIndex(l => new { l.EntityName, l.EntityId });
+        b.HasOne<MedicalService>().WithMany().HasForeignKey(i => i.MedicalServiceId).OnDelete(DeleteBehavior.Restrict);
     }
 }

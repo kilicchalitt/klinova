@@ -1,4 +1,4 @@
-@inject Klinova.Application.Settings.InstitutionService Institution
+@inject Klinova.Application.Organization.InstitutionService Institution
 @{
     var signedIn = User.Identity?.IsAuthenticated == true;
     var institution = signedIn ? await Institution.GetAsync() : null;

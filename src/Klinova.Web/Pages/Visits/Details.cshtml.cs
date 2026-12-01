@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Klinova.Application.Common;
 using Klinova.Application.Organization;
-using Klinova.Application.Services;
+using Klinova.Application.Billing;
 using Klinova.Application.Visits;
 using Klinova.Domain.Visits;
 using Klinova.Web.Infrastructure;
