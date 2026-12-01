@@ -1,7 +1,7 @@
 using Klinova.Application.Abstractions;
+using Klinova.Domain.Billing;
 using Klinova.Domain.Organization;
 using Klinova.Domain.Patients;
-using Klinova.Domain.Services;
 using Klinova.Infrastructure.Persistence;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;

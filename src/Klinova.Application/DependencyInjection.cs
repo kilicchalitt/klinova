@@ -7,8 +7,6 @@ using Klinova.Application.Organization;
 using Klinova.Application.Patients;
 using Klinova.Application.Reports;
 using Klinova.Application.Scheduling;
-using Klinova.Application.Services;
-using Klinova.Application.Settings;
 using Klinova.Application.Visits;
 using Microsoft.Extensions.DependencyInjection;
 

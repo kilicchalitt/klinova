@@ -15,6 +15,22 @@ tests/
 └── Klinova.Web.Tests           HTTP tests with WebApplicationFactory (security, roles, flows).
 ```
 
+### Feature areas
+
+Each layer is organised by the same feature areas, so the code for one feature is found under the
+same folder name in every project:
+
+| Area | Domain | Application | Infrastructure (`Persistence/Configurations`) | Web (`Pages`) |
+| --- | --- | --- | --- | --- |
+| Organization | `Facility`, `Polyclinic`, `Doctor`, `InstitutionProfile` | `FacilityService`, `PolyclinicService`, `DoctorService`, `InstitutionService` | `OrganizationConfiguration` | `Admin/Facilities`, `Admin/Polyclinics`, `Admin/Doctors`, `Admin/Settings` |
+| Patients | `Patient`, `TurkishNationalId` | `PatientService` | `PatientConfiguration` | `Patients` |
+| Scheduling | `WorkSchedule`, `DoctorLeave`, `Holiday`, `SlotCalculator` | `ScheduleService`, `AvailabilityService` | `SchedulingConfiguration` | `Admin/Schedules`, `Admin/Holidays` |
+| Appointments | `Appointment`, `WaitlistEntry` | `AppointmentService`, `AppointmentPolicy`, `WaitlistService` | `AppointmentConfiguration` | `Appointments`, `Portal` |
+| Visits | `Visit`, `VisitItem` | `VisitService` | `VisitConfiguration` | `Visits`, `Worklist` |
+| Billing | `MedicalService` (price list), `Payment` | `MedicalServiceCatalog`, `BillingService` | `BillingConfiguration` | `Billing`, `Admin/Services` |
+| Notifications | `Notification` | `NotificationService` | `NotificationConfiguration` | `Admin/Notifications`, `Portal/Notifications` |
+| Auditing | `AuditLog` | `AuditLogService` | `AuditLogConfiguration` | `Admin/AuditLogs` |
+
 ## Domain model
 
 ```mermaid

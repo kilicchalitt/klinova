@@ -2,10 +2,10 @@ using System.ComponentModel.DataAnnotations;
 using Klinova.Application.Abstractions;
 using Klinova.Application.Common;
 using Klinova.Domain.Common;
-using Klinova.Domain.Settings;
+using Klinova.Domain.Organization;
 using Microsoft.EntityFrameworkCore;
 
-namespace Klinova.Application.Settings;
+namespace Klinova.Application.Organization;
 
 public sealed class InstitutionInput
 {

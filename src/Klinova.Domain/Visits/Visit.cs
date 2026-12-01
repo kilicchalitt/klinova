@@ -2,7 +2,6 @@ using Klinova.Domain.Billing;
 using Klinova.Domain.Common;
 using Klinova.Domain.Organization;
 using Klinova.Domain.Patients;
-using Klinova.Domain.Services;
 
 namespace Klinova.Domain.Visits;
 
