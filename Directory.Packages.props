@@ -3,8 +3,8 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-    <EfCoreVersion>10.0.15</EfCoreVersion>
-    <AspNetCoreVersion>10.0.15</AspNetCoreVersion>
+    <EfCoreVersion>10.0.16</EfCoreVersion>
+    <AspNetCoreVersion>10.0.16</AspNetCoreVersion>
   </PropertyGroup>
 
   <ItemGroup Label="Data access">
